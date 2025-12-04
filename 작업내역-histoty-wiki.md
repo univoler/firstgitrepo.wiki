@@ -5,4 +5,4 @@ Welcome to the firstgitrepo wiki!
  - 사진 기능 추가 : 담당 developer 3
 
 ## 2월달 작업내역
- - 딥러닝 기능 추가 : 담당 developer 4
+ - 딥러닝 기능 추가 : 담당 developer 1
